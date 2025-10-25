@@ -1,0 +1,36 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%; 
+  width: 100%;  
+  font-family: Arial, sans-serif;
+
+}
+
+
+.App {
+  display: flex;
+  flex-direction: column; 
+  height: 100vh;
+  width: 100vw;  
+}
+
+
+.main-content {
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;  
+  text-align: center;
+  background-color: #161414; 
+}
+
+.page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.page p {
+  color: #555;
+}
